@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,interactive-widget=resizes-visual">
+<title>Roman Ifat · ML/AI Engineer</title>
+<meta name="description" content="Roman Ifat — ML/AI Engineer training models, architecting agentic inference pipelines, and shipping production AI systems.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Reenie+Beanie&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/head-stipple.webp" fetchpriority="high">
+<link rel="preload" as="image" href="assets/head-tone.webp">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%236d28d9'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23fff' font-family='sans-serif' font-weight='800' font-size='28'%3ERI%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<script>
+window.__short = function () {
+  document.documentElement.classList.toggle("short", (window.__vh || innerHeight) < 761);
+};
+window.__vhSet = function (h) {
+  window.__vh = h;
+  document.documentElement.style.setProperty("--vh", h / 100 + "px");
+  __short();
+};
+if (matchMedia("(pointer:coarse)").matches) __vhSet(innerHeight);
+else __short();
+</script>
+</head>
+<body>
+
+<!-- FLOATING TACTILE NAV -->
+<header class="nav" id="nav">
+  <a class="jdm" href="#top" aria-label="Roman Ifat — home"><i></i><span>RI</span></a>
+  <nav class="links" aria-label="Main">
+    <span class="hl" id="navHl" aria-hidden="true"></span>
+    <a href="#what">Process</a>
+    <a href="#growth">Scale</a>
+    <a href="#ai">AI</a>
+    <a href="#work">Work</a>
+    <a href="#play">Play</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <button class="mail" id="mailBtn" type="button">
+    <span class="addr">ifat@oqviangroup.com</span>
+    <b>Copy</b>
+  </button>
+</header>
+
+<!-- SECTION 1: HERO (WHITE–LAVENDER GRADIENT + YOUR LIVE CODE PORTRAIT) -->
+<section class="hero" id="top">
+  <div class="pin">
+    <div class="glyphs" id="glyphs" aria-hidden="true"></div>
+
+    <div class="copy copy-a" id="copyA">
+      <h1 class="disp split in">
+        <span class="w" style="--i:0">I</span>
+        <span class="w" style="--i:1">train</span>
+        <span class="w" style="--i:2">models,</span><br>
+        <span class="g">
+          <span class="w" style="--i:3">build</span>
+          <span class="w" style="--i:4">AI</span>
+          <span class="w" style="--i:5">systems</span>
+          <span class="w" style="--i:6">&amp;</span>
+          <span class="w" style="--i:7">ship</span>
+          <span class="w" style="--i:8">code.</span>
+        </span>
+      </h1>
+      <p class="rise in" style="--rd:.45s">Roman Ifat &middot; ML/AI Engineer.</p>
+    </div>
+
+    <div class="copy copy-b" id="copyB" aria-hidden="true">
+      <h2 class="disp">That's me.<br><span class="g">Here's how I work.</span></h2>
+    </div>
+
+    <div class="stage" id="stage">
+      <div class="layer head" id="head">
+        <img fetchpriority="high" src="assets/head-stipple.webp" width="1120" height="1715" alt="Portrait of Roman Ifat drawn in code characters">
+        <canvas id="headCv" aria-hidden="true"></canvas>
+      </div>
+
+      <span class="hero-hi" id="heroHi" role="button" tabindex="0" aria-label="Hi, I'm Roman">
+        <span class="hi-t" id="hiT">Hi, I'm Roman</span>
+        <span class="hi-wave" aria-hidden="true">👋</span>
+        <em class="hi-sub" id="hiSub" aria-hidden="true"></em>
+      </span>
+
+      <div class="hero-hand" id="heroHand">
+        Roman Ifat<span class="hh-2">,<br>ML/AI Engineer</span>
+        <svg viewBox="0 0 108 44">
+          <path d="M6 4c12 24 44 34 94 26m0 0-9-7m9 7-10 6"></path>
+        </svg>
+      </div>
+    </div>
+
+    <div class="hint" id="hint">
+      <span>Scroll</span>
+      <i></i>
+    </div>
+  </div>
+</section>
+
+<main class="sheet">
+
+  <!-- SECTION 2: STICKY BIO SCRUB (#about) -->
+  <section class="panel p-intro center" id="about">
+    <div class="wrap">
+      <h2 class="disp bio" id="bio">
+        <span class="ln lead lit">
+          I build AI at <span class="chip-lg" style="--rot:-2deg">Oqvian</span> with
+          <span class="chip-lg" style="--rot:2deg">PyTorch</span> &amp;
+          <span class="chip-lg" style="--rot:-1.5deg">CUDA</span>.
+        </span>
+        <span class="ln">I <span class="vt on" style="--vr:-2deg"><span class="vst">⚡</span>train</span> custom models,</span>
+        <span class="ln"><span class="vt on" data-pair="br" style="--vr:2deg"><span class="vst">🧠</span>evaluate</span> every edge case,</span>
+        <span class="ln">and <span class="vt on" data-pair="ck" style="--vr:-1.5deg"><span class="vst">✓</span>ship</span> fast inference to production.</span>
+      </h2>
+    </div>
+  </section>
+
+  <!-- SECTION 3: SCROLL-PINNED 5-PHASE CRAFT STUDIO (#what) -->
+  <section class="panel p-what" id="what">
+    <div class="craft-track" id="craftTrack">
+      <div class="craft-pin" id="craftPin">
+        <h2 class="disp h2 craft-h">
+          <canvas id="spinPoly" width="168" height="168" aria-label="spinning 3D tensor crystal"></canvas>
+          <span>Many hats,<br><span class="g">one job:</span> AI that works.</span>
+        </h2>
+
+        <div class="steps" id="craftSteps" role="tablist" aria-label="ML process phases">
+          <button type="button" class="si on" data-p="0"><i>👂</i><span>Frame</span></button>
+          <span class="bar"><b></b></span>
+          <button type="button" class="si" data-p="1"><i>🧠</i><span>Data</span></button>
+          <span class="bar"><b></b></span>
+          <button type="button" class="si" data-p="2"><i>⚡</i><span>Train &amp; Code</span></button>
+          <span class="bar"><b></b></span>
+          <button type="button" class="si" data-p="3"><i>🚀</i><span>Ship</span></button>
+          <span class="bar"><b></b></span>
+          <button type="button" class="si" data-p="4"><i>📈</i><span>Measure</span></button>
+        </div>
+
+        <div class="cframe" id="cframe">
+          <div class="fchrome">
+            <b></b><b></b><b></b>
+            <span>Oqvian Studio &middot; live ML inference console</span>
+          </div>
+          <div class="fbody" id="fbody">
+            <!-- Wireframe SVG that draws itself during Phase 0-1 -->
+            <svg class="wire" id="wireSvg" viewBox="0 0 1200 675" preserveAspectRatio="none" aria-hidden="true">
+              <rect x="0" y="0" width="200" height="675"/>
+              <rect x="232" y="88" width="560" height="228" rx="20"/>
+              <rect x="808" y="88" width="360" height="228" rx="20"/>
+              <rect x="232" y="332" width="560" height="316" rx="20"/>
+              <rect x="808" y="332" width="360" height="158" rx="20"/>
+              <rect x="808" y="506" width="360" height="142" rx="20"/>
+              <line x1="232" y1="54" x2="540" y2="54"/>
+              <path d="M256 540 C 360 510, 460 470, 560 490 S 700 410, 765 400"/>
+            </svg>
+
+            <!-- Scaled 1200x675 crisp Studio UI wiped in via clip-path -->
+            <div class="scr fin" id="craftScr">
+              <aside class="f-side">
+                <div class="f-logo"><i></i> Oqvian AI</div>
+                <div class="f-nav f-on">Overview</div>
+                <div class="f-nav">Datasets</div>
+                <div class="f-nav">Evals <em>94.6%</em></div>
+                <div class="f-nav">Traces</div>
+                <div class="f-nav">Endpoints <em>Live</em></div>
+                <div class="f-nav">Guardrails</div>
+              </aside>
+              <header class="f-top">
+                <div class="f-hi">Production Cluster<small>Roman Ifat &middot; real-time inference &amp; golden evals</small></div>
+                <div class="f-reg"><span class="f-on">US</span><span>EU</span><span>AP</span></div>
+              </header>
+
+              <span class="f-spec" style="left:236px;top:68px">Golden set · 1,240 traces</span>
+              <span class="f-spec" style="left:812px;top:68px">Sub-120ms p95 SLA</span>
+              <span class="f-spec" style="left:236px;top:312px">Throughput · FP8 quantized</span>
+
+              <section class="f-card" style="left:232px;top:88px;width:560px;height:228px">
+                <div class="f-lab">Eval Pass@1 (Golden Set)</div>
+                <div class="f-big">94.6<small style="font-size:28px;color:var(--g)">%</small></div>
+                <div class="f-up">↑ +6.4% vs base checkpoint &middot; 0 regressions</div>
+                <div class="f-chips"><span class="f-chip f-on">FP8</span><span class="f-chip">BF16</span><span class="f-chip">INT4</span></div>
+                <div class="f-acts">
+                  <span class="f-btn2 f-pri">Run eval suite</span>
+                  <span class="f-btn2">Compare LoRA</span>
+                  <span class="f-btn2">Export traces</span>
+                </div>
+              </section>
+
+              <section class="f-card" style="left:808px;top:88px;width:360px;height:228px">
+                <div class="f-lab">Live Inference Trace</div>
+                <div style="font:700 24px var(--display);margin:10px 0 6px">112ms p95 TTFT</div>
+                <div class="f-track">
+                  <div class="f-st"><i></i>Ingest</div>
+                  <div class="f-st"><i></i>Embed</div>
+                  <div class="f-st f-now"><i></i>Rerank</div>
+                  <div class="f-st"><i></i>Verify</div>
+                </div>
+                <div style="margin-top:18px;font-size:12.5px;color:var(--muted)">Groundedness verified &middot; <strong>0 hallucinations</strong></div>
+              </section>
+
+              <section class="f-card" style="left:232px;top:332px;width:560px;height:316px">
+                <div class="f-lab">Token throughput &middot; Last 12 checkpoints</div>
+                <div style="font:700 30px var(--display);margin:6px 0 2px">4,280 tok/s</div>
+                <div style="font-size:12.5px;color:#16a34a;font-weight:600">↑ 2.6× faster with speculative decoding</div>
+                <svg viewBox="0 0 512 130" style="width:100%;height:150px;margin-top:16px">
+                  <g fill="#ece5ff">
+                    <rect x="6" y="88" width="28" height="42" rx="6"/><rect x="49" y="80" width="28" height="50" rx="6"/>
+                    <rect x="92" y="72" width="28" height="58" rx="6"/><rect x="135" y="65" width="28" height="65" rx="6"/>
+                    <rect x="178" y="68" width="28" height="62" rx="6"/><rect x="221" y="54" width="28" height="76" rx="6"/>
+                    <rect x="264" y="48" width="28" height="82" rx="6"/><rect x="307" y="42" width="28" height="88" rx="6"/>
+                    <rect x="350" y="34" width="28" height="96" rx="6"/><rect x="393" y="26" width="28" height="104" rx="6"/>
+                    <rect x="436" y="18" width="28" height="112" rx="6"/>
+                  </g>
+                  <rect x="479" y="8" width="28" height="122" rx="6" fill="#6d28d9"/>
+                </svg>
+              </section>
+
+              <section class="f-card" style="left:808px;top:332px;width:360px;height:158px">
+                <div class="f-lab" style="margin-bottom:6px">Deployed Endpoints</div>
+                <div class="f-row"><b>Llama-3.3-70B-FP8</b><span style="font-family:var(--mono);color:var(--brand)">112ms</span></div>
+                <div class="f-row"><b>Qwen-2.5-Coder-32B</b><span style="font-family:var(--mono);color:var(--brand)">78ms</span></div>
+                <div class="f-row"><b>BGE-M3 Reranker</b><span style="font-family:var(--mono);color:var(--brand)">14ms</span></div>
+              </section>
+
+              <section class="f-card f-nudge" style="left:808px;top:506px;width:360px;height:142px">
+                <div class="f-lab">Complexity Router</div>
+                <p>Easy tasks → 8B. Deep reasoning → 70B.</p>
+                <span style="position:absolute;bottom:18px;left:24px;font:600 12px var(--mono);opacity:.85">−41% GPU spend</span>
+              </section>
+            </div>
+
+            <!-- Phase 0 Overlay: Sticky Notes -->
+            <div class="craft-ov show" data-ov="0">
+              <div class="notes-pile">
+                <div class="note-card" style="--r:-2.2deg"><b>Error Trace</b><p>“Hallucination rate sits at 8.4% on multi-hop docs. Cut it below 1%.”</p></div>
+                <div class="note-card" style="--r:1.8deg"><b>Latency SLA</b><p>“p95 time-to-first-token must stay under 180ms at 4k req/s.”</p></div>
+                <div class="note-card" style="--r:1.2deg"><b>Unit Economics</b><p>“70B on every call burns GPU margin — quantize &amp; route smartly.”</p></div>
+                <div class="note-card" style="--r:-1.4deg"><b>Compliance</b><p>“Three regions, one model codebase, strict PII guardrails.”</p></div>
+              </div>
+            </div>
+
+            <!-- Phase 3 Overlay: PR Card -->
+            <div class="craft-ov" data-ov="3">
+              <div class="pr-ov">
+                <small>Pull request #482 &middot; oqvian/inference-engine</small>
+                <h4>feat(router): FP8 speculative decoding + NLI citation gate</h4>
+                <ul>
+                  <li>Golden evals (1,240 cases) <b>✓ 1240/1240</b></li>
+                  <li>Latency load test p95 <b>✓ 112ms</b></li>
+                  <li>Prompt-injection red team <b>✓ Passed</b></li>
+                  <li>24h shadow canary traffic <b>✓ 0 drift</b></li>
+                </ul>
+                <button type="button" class="btn violet" id="craftMergeBtn" style="width:100%;height:42px;font-size:14px">Merge → production</button>
+              </div>
+            </div>
+
+            <!-- Phase 4 Overlay: Measured Impact Pills -->
+            <div class="craft-ov" data-ov="4">
+              <div class="measure-grid">
+                <span class="mpill" style="--r:-2deg"><b>−78%</b> Hallucinations</span>
+                <span class="mpill" style="--r:1.5deg"><b>2.6×</b> Throughput</span>
+                <span class="mpill" style="--r:-1deg"><b>−41%</b> GPU cost</span>
+                <span class="mpill" style="--r:2deg"><b>112ms</b> p95 TTFT</span>
+                <span class="mpill" style="--r:-1.5deg"><b>94.6%</b> Pass@1</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <p class="craft-cap" id="craftCap">Scroll or click a stage — watch raw failure notes turn into wireframes, live evals, merged PRs, and measured impact.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: END-TO-END ML LIFECYCLE CURVE (#growth) -->
+  <section class="panel p-growth" id="growth">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="disp h2">Scale, <span class="g">end to end.</span></h2>
+        <p class="rise">I work on the entire ML lifecycle, from “Does this idea work?” to “99.98% reliable in production.” Every stage has one failure mode that decides whether the system ships.</p>
+      </div>
+
+      <div class="jr rise">
+        <div class="jr-chart">
+          <svg id="jrSvg" viewBox="0 0 900 220" preserveAspectRatio="none" aria-hidden="true"></svg>
+          <span class="jr-note">naive pipelines drop off here ↘</span>
+          <div class="jr-stages">
+            <div class="jr-st"><small>01 · Collect</small><b>Raw logs</b><span>“Is the signal real?”</span></div>
+            <div class="jr-st"><small>02 · Curate</small><b>Gold pairs</b><span>“Are edge cases clean?”</span></div>
+            <div class="jr-st"><small>03 · Train</small><b>LoRA / DPO</b><span>“Does it generalize?”</span></div>
+            <div class="jr-st"><small>04 · Eval</small><b>Auto-gates</b><span>“Any regressions?”</span></div>
+            <div class="jr-st"><small>05 · Serve</small><b>vLLM / FP8</b><span>“Fast at peak load?”</span></div>
+            <div class="jr-st"><small>06 · Monitor</small><b>Drift loop</b><span>“Catch errors live.”</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="g-cards rise">
+        <div class="gcard">
+          <div class="gvis">
+            <span class="leak-pill">leak!</span>
+            <div class="mini-leak">
+              <i style="height:64px"></i><i style="height:56px"></i><i class="drop" style="height:24px"></i><i style="height:20px"></i><i style="height:17px"></i>
+            </div>
+          </div>
+          <div>
+            <span class="gnum">01</span>
+            <h3>Find the real leak</h3>
+            <p>Metrics show me <em>where</em> accuracy drops. Reading 50 real failed traces tells me <em>why</em>.</p>
+          </div>
+        </div>
+
+        <div class="gcard">
+          <div class="gvis">
+            <div class="mini-ab">
+              <div class="ab-box">A · base<strong>88.2%</strong></div>
+              <div class="ab-box win">B · DPO ✓<strong>94.6%</strong></div>
+            </div>
+          </div>
+          <div>
+            <span class="gnum">02</span>
+            <h3>Run clean ablations</h3>
+            <p>One hypothesis, the smallest change that could prove it, and an automated golden set signed off up front.</p>
+          </div>
+        </div>
+
+        <div class="gcard">
+          <div class="gvis">
+            <div class="mini-roll">
+              <span>10%</span><span>→</span><span>50%</span><span>→</span><span class="on">100%</span>
+            </div>
+          </div>
+          <div>
+            <span class="gnum">03</span>
+            <h3>Ship behind flags</h3>
+            <p>Shadow-score live traffic, canary at 10%, measure p95 latency and groundedness before full rollout.</p>
+          </div>
+        </div>
+
+        <div class="gcard">
+          <div class="gvis">
+            <div class="mini-kk">
+              <span class="ok">✓ Golden evals</span>
+              <span class="no">✕ Vibes-only prompts</span>
+              <span class="ok">✓ Grounded citations</span>
+            </div>
+          </div>
+          <div>
+            <span class="gnum">04</span>
+            <h3>Keep or kill</h3>
+            <p>What beats baseline ships to production. What loses gets written down — my own ideas included.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="collab">
+        Together with <span>Research</span> <span>Infra</span> <span>Product</span> <span>Data</span> <span>Security</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5: AI BENTO SHOWCASE (4 ICONIC CARDS + 3 PRINCIPLES) (#ai) -->
+  <section class="panel p-ai" id="ai">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="disp h2">AI is my craft.<br><span class="g">The rigor is still mine.</span></h2>
+        <p class="rise">I architect models, build agent runtimes, and show up with working prototypes and benchmarks — so teams move straight from idea to verified production code.</p>
+      </div>
+
+      <div class="bento">
+        <!-- Card 01: Liquid-Glass Interactive Agent Phone with Ghost Finger -->
+        <article class="aic rise">
+          <div class="aic-top"><span>Agent Runtime · Liquid Glass</span><span>Double-tap cards</span></div>
+          <div class="aic-stage">
+            <div class="phone" id="agentPhone">
+              <div class="phone-bar"><span>9:41</span><span>Oqvian</span><span>98ms</span></div>
+              <div class="phone-feed" id="phoneFeed"></div>
+              <div class="glass-bar" id="phoneTabs">
+                <button type="button" class="on" data-pt="live">Live</button>
+                <button type="button" data-pt="saved">Saved <span class="badge" id="savedCnt">0</span></button>
+                <button type="button" data-pt="evals">Evals</button>
+              </div>
+              <div class="ghost-finger" id="ghostFinger"></div>
+            </div>
+          </div>
+          <div class="aic-foot">
+            <div>
+              <h3>Agent runtimes &amp; live traces.</h3>
+              <p>Liquid-glass mobile/web clients wired to deterministic tool calls — double-tap any trace to bookmark it.</p>
+            </div>
+            <span class="aic-num">01</span>
+          </div>
+        </article>
+
+        <!-- Card 02: Bold Inline 3D Tensor + Interactive 3D Toggle -->
+        <article class="aic rise">
+          <div class="aic-top"><span>Embeddings · 3D Geometry</span><span>Drag &amp; toggle</span></div>
+          <div class="aic-stage c3d-stage">
+            <div class="c3d-line">
+              <span>Every</span>
+              <canvas id="mini3d" width="124" height="124" title="Drag to spin 3D tensor"></canvas>
+              <span>model</span>
+              <span>here</span>
+              <button type="button" class="sw3d on" id="sw3d" aria-label="Toggle 3D spin speed"><i></i></button>
+              <span>is mine</span>
+            </div>
+            <div class="c3d-sub" id="c3dSub">trained &middot; quantized &middot; evaluated &middot; directed in code</div>
+          </div>
+          <div class="aic-foot">
+            <div>
+              <h3>3D latent space &amp; custom kernels.</h3>
+              <p>From vector geometry and embeddings to low-level FP8 inference optimizations directed directly in code.</p>
+            </div>
+            <span class="aic-num">02</span>
+          </div>
+        </article>
+
+        <!-- Card 03: Visual 4-Stage Frame -> Code -> Git -> Approved PR -->
+        <article class="aic rise">
+          <div class="aic-top"><span>PyTorch &middot; Git &middot; CI</span><span>Click stages</span></div>
+          <div class="aic-stage">
+            <div class="pr-stage">
+              <div class="pr-view" id="prView"></div>
+              <div class="pr-dots" id="prDots">
+                <button type="button" class="on" data-s="0">Design</button>
+                <button type="button" data-s="1">Code</button>
+                <button type="button" data-s="2">Ship</button>
+                <button type="button" data-s="3">Approved</button>
+              </div>
+            </div>
+          </div>
+          <div class="aic-foot">
+            <div>
+              <h3>From paper to merged PR.</h3>
+              <p>I design the model architecture, write clean typed Python &amp; CUDA code, and pass every CI eval gate.</p>
+            </div>
+            <span class="aic-num">03</span>
+          </div>
+        </article>
+
+        <!-- Card 04: Hold to Ship Magnetic Tensor Field -->
+        <article class="aic rise">
+          <div class="aic-top"><span>Motion &middot; Tensor Field</span><span>Press &amp; hold</span></div>
+          <div class="aic-stage" id="holdStage">
+            <canvas id="fieldCv"></canvas>
+            <div class="hold-wrap">
+              <button type="button" class="hold-btn" id="holdBtn">
+                <span class="hold-fill" id="holdFill"></span>
+                <span id="holdLabel">Hold to ship</span>
+              </button>
+              <span class="hold-hint">press &amp; hold, the field answers</span>
+            </div>
+          </div>
+          <div class="aic-foot">
+            <div>
+              <h3>Interfaces you can feel.</h3>
+              <p>Springs, tactile states, and real-time tensor particle physics tuned by hand until they feel effortless.</p>
+            </div>
+            <span class="aic-num">04</span>
+          </div>
+        </article>
+      </div>
+
+      <!-- 3 Illustrated Principle Cards -->
+      <div class="principles rise">
+        <div class="pcard">
+          <div class="pdiag">
+            <div class="ctx-cut"><b>not past here</b></div>
+            <div class="ctx-bar">
+              <span style="width:28%;background:#6d28d9"></span>
+              <span style="width:22%;background:#a78bfa"></span>
+              <span style="width:18%;background:#c4b5fd"></span>
+            </div>
+            <div style="display:flex;gap:6px;font:600 10.5px var(--mono);color:var(--muted)">
+              <span>files</span><span>shell</span><span>RAG</span><span>MCP</span>
+            </div>
+          </div>
+          <h3>Context, tools, limits.</h3>
+          <p>I know what the model is good at, how much context stays sharp, and where deterministic code wins.</p>
+        </div>
+
+        <div class="pcard">
+          <div class="pdiag">
+            <div style="display:flex;flex-wrap:wrap;gap:5px;font:600 10.5px var(--mono)">
+              <span style="padding:3px 8px;border-radius:999px;background:#fff;border:1px solid var(--line)">Traces</span>
+              <span style="padding:3px 8px;border-radius:999px;background:#fff;border:1px solid var(--line)">Golden Evals</span>
+              <span style="padding:3px 8px;border-radius:999px;background:var(--brand);color:#fff">in every prompt</span>
+            </div>
+            <div style="font:700 12px var(--mono);color:#16a34a">data-backed ✓ &middot; I direct, it drafts</div>
+          </div>
+          <h3>Every decision is still mine.</h3>
+          <p>Models generate candidates. I set the architecture, bring the benchmarks, and verify every line.</p>
+        </div>
+
+        <div class="pcard">
+          <div class="pdiag">
+            <span style="font:700 12px var(--mono);color:#16a34a">✓ grounded &amp; verified</span>
+            <div class="bar-line"><b>the bar</b></div>
+            <span style="font:700 12px var(--mono);color:#e11d48;opacity:.75">✕ looks AI-slop / hallucinates</span>
+          </div>
+          <h3>If it hallucinates, it doesn't ship.</h3>
+          <p>AI speeds up the work. It never lowers the engineering standard for what goes to production.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 6: SELECTED WORK (FLOATING BRANDS + INTERACTIVE LOCK + CASES + AI BUDDY) (#work) -->
+  <section class="panel p-work" id="work">
+    <div class="wrap center">
+      <div class="sec-head" style="margin-bottom:36px">
+        <h2 class="disp h2">Selected <span class="g">work.</span></h2>
+        <p class="rise">AI platforms, model pipelines, and inference systems I architected and shipped.</p>
+      </div>
+
+      <!-- Floating scattered stack/brand stage + interactive lock box -->
+      <div class="wl-stage rise" id="workLockStage">
+        <span class="wl-b" style="left:8%;top:12%;--kr:-5deg;--d:0s">Oqvian</span>
+        <span class="wl-b" style="left:4%;top:48%;--kr:4deg;--d:.8s">PyTorch</span>
+        <span class="wl-b" style="left:11%;bottom:14%;--kr:-3deg;--d:1.5s">vLLM</span>
+        <span class="wl-b" style="right:9%;top:14%;--kr:4deg;--d:.4s">CUDA</span>
+        <span class="wl-b" style="right:4%;top:46%;--kr:-4deg;--d:1.2s">Hugging Face</span>
+        <span class="wl-b" style="right:10%;bottom:14%;--kr:3deg;--d:2s">Kubernetes</span>
+
+        <div class="lock-box" id="lockBox">
+          <span class="lock-ico" id="lockIco">🔒</span>
+          <h3>Case studies &amp; benchmarks</h3>
+          <p id="lockMsg">Enter demo key <code>oqvian</code> or click preview to explore architectures.</p>
+          <form class="lock-form" id="lockForm">
+            <input type="password" id="lockPw" placeholder="Enter password (try: oqvian)" autocomplete="new-password">
+            <button type="submit" class="btn violet" style="height:44px;padding:0 18px;font-size:14px">Unlock</button>
+          </form>
+          <div class="lock-actions">
+            <button type="button" id="previewUnlockBtn">Preview public cases ↓</button>
+            <a href="mailto:ifat@oqviangroup.com?subject=Portfolio%20Access">Ask me for NDA key ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Clickable Case Studies (expandable/clickable into slide-over drawer) -->
+      <div class="work-grid" id="workGrid">
+        <article class="wcard rise" data-case="0" tabindex="0">
+          <div>
+            <span class="wtag">Inference &middot; Systems</span>
+            <h3>Oqvian Multi-Model Router</h3>
+            <p>Dynamic complexity classifier routing queries across FP8 8B &amp; 70B models with speculative decoding.</p>
+          </div>
+          <div class="wfoot"><span>−41% GPU cost &middot; 112ms</span><span>Open →</span></div>
+        </article>
+
+        <article class="wcard rise" data-case="1" tabindex="0">
+          <div>
+            <span class="wtag">RAG &middot; Verification</span>
+            <h3>Grounded Citation Engine</h3>
+            <p>Hybrid BM25 + dense vector retrieval paired with claim-level NLI verification for zero-hallucination answers.</p>
+          </div>
+          <div class="wfoot"><span>−78% hallucinations</span><span>Open →</span></div>
+        </article>
+
+        <article class="wcard rise" data-case="2" tabindex="0">
+          <div>
+            <span class="wtag">Fine-Tuning &middot; Evals</span>
+            <h3>LoRA &amp; Golden Eval Harness</h3>
+            <p>End-to-end preference curation, DPO fine-tuning, and CI regression suite running 1,240 automated checks.</p>
+          </div>
+          <div class="wfoot"><span>94.6% Pass@1</span><span>Open →</span></div>
+        </article>
+      </div>
+
+      <!-- Interactive Plush Terminal Buddy (like floofbot) -->
+      <div class="buddy-strip rise">
+        <div class="buddy-left">
+          <div class="buddy-stage" id="buddyStage" role="button" tabindex="0" aria-label="Interact with Tensor Buddy">
+            <svg class="buddy-svg" viewBox="0 0 100 100">
+              <rect x="18" y="24" width="64" height="54" rx="20" fill="#a78bfa" stroke="#ffffff" stroke-width="3"/>
+              <line x1="50" y1="24" x2="50" y2="12" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+              <circle cx="50" cy="10" r="5" fill="#ddd6fe"/>
+              <rect x="28" y="38" width="44" height="24" rx="10" fill="#171326"/>
+              <circle cx="41" cy="50" r="4.5" fill="#c4b5fd"/>
+              <circle cx="59" cy="50" r="4.5" fill="#c4b5fd"/>
+              <path id="buddyMouth" d="M44 68 Q50 74 56 68" fill="none" stroke="#171326" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div>
+            <span class="buddy-mood" id="buddyMood">state: training</span>
+            <h3 class="disp" style="font-size:24px;margin:6px 0 4px">tensorbot &middot; terminal buddy</h3>
+            <p style="margin:0;font-size:14.5px;color:var(--muted);max-width:520px">A plush terminal companion that sits above your shell prompt and reacts live to training loss, eval passes, and GPU utilization.</p>
+          </div>
+        </div>
+        <button type="button" class="btn violet" id="buddyBtn" style="height:44px;font-size:14px">Try me ✦</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 7: SCROLL-TO-TIDY KNOLLING PLAYGROUND (#play) -->
+  <section class="panel p-play" id="play">
+    <div class="knoll-track" id="knollTrack">
+      <div class="knoll-pin">
+        <div class="wrap center">
+          <span class="kick">About me</span>
+          <h2 class="disp h2" style="margin-top:14px">Everything in its place. <span class="g">Mostly.</span></h2>
+          <p style="margin:10px auto 0;color:var(--muted);max-width:560px">Things I like outside of training runs. Scroll to tidy up, drag to make a mess, click anything for a surprise.</p>
+        </div>
+
+        <div class="knoll-stage" id="knollStage">
+          <div class="k-bar">
+            <div class="kset" role="group" aria-label="Show items or stack">
+              <button type="button" class="on" data-kmode="items">Items</button>
+              <button type="button" data-kmode="stack">Apps</button>
+            </div>
+            <button type="button" class="al-btn" id="alBtn">⊞ Auto layout</button>
+          </div>
+          <div id="knollItems"></div>
+          <button type="button" class="vac-btn" id="vacBtn" aria-label="Vacuum up the mess">🧹 Click to clean up</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 8: ROUNDED DEEP VIOLET FOOTER WITH 24H CLOCKS + EDGE-TO-EDGE WORDMARK (#contact) -->
+  <section class="panel p-contact center" id="contact">
+    <footer class="ft">
+      <div class="wrap ft-tz">
+        <h3 class="ft-tz-h">Roman Ifat &middot; ML/AI Engineer.<br><span>Working with London, New York &amp; San Francisco, on their time too.</span></h3>
+        <div class="tz-g" id="tzRows"></div>
+        <div class="tz-overlap">✦ everyone online &middot; async-first &middot; 13:00–17:00 UTC overlap</div>
+      </div>
+
+      <div class="wrap">
+        <div class="ft-cta">
+          <button class="btn light" type="button" id="ftCopyBtn">ifat@oqviangroup.com &middot; Copy</button>
+          <a class="btn violet" href="mailto:ifat@oqviangroup.com">Email me ↗</a>
+          <a class="btn" href="#top" style="background:rgba(255,255,255,.12);box-shadow:none;border:1px solid rgba(255,255,255,.22)">↑ Back to top</a>
+        </div>
+
+        <nav class="elsewhere" aria-label="Elsewhere">
+          <a href="#work">Selected Work ↗</a>
+          <a href="#ai">AI Lab ↗</a>
+          <a href="mailto:ifat@oqviangroup.com">ifat@oqviangroup.com ↗</a>
+        </nav>
+
+        <div class="ft-word" id="ftWord" aria-label="Roman Ifat"></div>
+
+        <div class="ft-meta">
+          <span>© 2026 Roman Ifat &middot; ML/AI Engineer</span>
+          <span>Built with pure code &amp; lavender craft</span>
+        </div>
+      </div>
+    </footer>
+  </section>
+
+</main>
+
+<!-- CASE STUDY SLIDE-OVER DRAWER -->
+<div class="drawer-bg" id="drawerBg"></div>
+<aside class="drawer" id="drawer" aria-hidden="true">
+  <button class="drawer-close" id="drawerClose" type="button" aria-label="Close case study">✕</button>
+  <div id="drawerContent"></div>
+</aside>
+
+<script src="app.js"></script>
+</body>
+</html>
